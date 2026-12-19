@@ -25,6 +25,12 @@
   description: Slice a sprite sheet into frames, build and preview animations, and export a packed atlas with JSON.
   tags: [tool, gamedev]
 
+- name: CineLab
+  link: /cinelab/
+  image: /assets/img/projects/cinelab.png
+  description: Explore cinematography on a virtual set. Change lenses, pull focus and move the camera to see how each choice shapes a shot. Bring your own still to compare framing.
+  tags: [tool, cinematography]
+
 - name: PDF Collator
   link: /pdfcollator
   image: /assets/img/projects/pdfcollator.png
